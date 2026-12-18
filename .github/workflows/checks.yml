@@ -1,0 +1,27 @@
+name: Tests and paper figures
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install scorer, paper dependencies and test tools
+        run: python -m pip install -c requirements-paper.txt ".[paper,test]"
+      - name: Test the installed package
+        run: python -m pytest -q -rs -o pythonpath=.
+      - name: Recompute benchmarks from saved data
+        run: python -m benchmarks.verify
+      - name: Generate the four PDFs
+        run: python -m figures

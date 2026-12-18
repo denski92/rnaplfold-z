@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rnaplfold-z"
+version = "1.0.0.dev0"
+description = "Single-run dinucleotide z-scores for local RNA accessibility"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Denis Skibinski"}]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+paper = ["pandas>=2.0", "matplotlib>=3.8"]
+test = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/denski92/rnaplfold-z"
+
+[project.scripts]
+rnaplfold-z = "rnaplfold_z.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+rnaplfold_z = ["weights/*.json", "weights/*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100

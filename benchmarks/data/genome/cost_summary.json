@@ -1,0 +1,65 @@
+{
+ "settings": {
+  "W": 300,
+  "L": 150,
+  "u": [
+   1,
+   5,
+   30
+  ],
+  "u_fold": 30,
+  "halo": 820,
+  "piece": 250000
+ },
+ "chunks": 5774,
+ "core_nt": 5750003044,
+ "acgu_nt": 5512662082,
+ "folded_nt": 5556846500,
+ "scored5": 5512317360,
+ "wall_h": {
+  "rnaplfold": 2240.2947083333333,
+  "model_scoring": 168.10233333333335,
+  "io_other": 2.0172666666666665,
+  "total": 2410.414297222222
+ },
+ "cpu_h": {
+  "rnaplfold": 2215.0933722222226,
+  "model_scoring": 166.0501611111111,
+  "python_total": 170.3853333333333,
+  "total": 2385.4787055555557
+ },
+ "scoring_over_rnaplfold": {
+  "cpu": 0.07496305266108333,
+  "wall": 0.07503581234559673
+ },
+ "cpu_s_per_mb_folded": {
+  "rnaplfold": 1435.0470433185442,
+  "model_scoring": 107.57550707941995
+ },
+ "cpu_s_per_mb_scored5": {
+  "rnaplfold": 1446.6395200438897,
+  "model_scoring": 108.4445145226544
+ },
+ "chunk_total_s": {
+  "median": 1506.52,
+  "p95": 2231.3939999999993,
+  "max": 12813.48
+ },
+ "peak_rss_mb": {
+  "python": 1080.4,
+  "rnaplfold": 206.8
+ },
+ "slurm": {
+  "jobs": 5784,
+  "states": {
+   "COMPLETED": 5773,
+   "CANCELLED": 10,
+   "RUNNING": 1
+  },
+  "elapsed_h": 2420.161666666667,
+  "alloc_cpu_h": 4840.323333333334,
+  "total_cpu_h": 2386.6527066666667,
+  "max_rss_mb": 1091.92578125,
+  "note": "alloc_cpu_h = elapsed x allocated CPUs (what the cluster books); total_cpu_h = CPU time used"
+ }
+}

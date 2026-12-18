@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use RNAplfold-Z, please cite this software and the associated manuscript."
+title: RNAplfold-Z
+type: software
+repository-code: "https://github.com/denski92/rnaplfold-z"
+authors:
+  - family-names: Skibinski
+    given-names: Denis
+    affiliation: University of Vienna
+license: MIT
+abstract: "A NumPy ensemble that estimates a dinucleotide background for local RNA opening energies from one RNAplfold run."
+keywords:
+  - RNA secondary structure
+  - RNA accessibility
+  - RNAplfold
+  - dinucleotide shuffling
